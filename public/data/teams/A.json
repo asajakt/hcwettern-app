@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-11-28T19:07:44.988Z",
- "sourceUpdatedAt": "2026-11-28 10:41",
+ "updatedAt": "2026-11-28T20:07:43.753Z",
+ "sourceUpdatedAt": "2026-11-28 20:16",
  "standings": [
   {
    "rank": 1,
@@ -1161,7 +1161,7 @@
   {
    "scheduleId": "93304065",
    "round": 13,
-   "date": "2026-11-29T16:00",
+   "date": "2026-12-04T19:00",
    "home": "Rydaholms SK",
    "away": "Linköping Mighty Ravens HC",
    "venue": "Talavidshallen",
