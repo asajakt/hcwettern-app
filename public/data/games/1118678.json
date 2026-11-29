@@ -1,0 +1,42 @@
+{
+ "gameId": "1118678",
+ "home": "HC Wettern",
+ "away": "Virserums SGF",
+ "homeAbbr": "WET",
+ "awayAbbr": "VIR",
+ "date": "2026-11-29T16:00",
+ "venue": "Vadstena Ishall",
+ "status": "live",
+ "statusText": "1:a perioden",
+ "homeScore": 0,
+ "awayScore": 0,
+ "periods": "0-0",
+ "shots": [
+  0,
+  0
+ ],
+ "pim": [
+  0,
+  0
+ ],
+ "spectators": 510,
+ "events": [
+  {
+   "period": "1:a perioden",
+   "time": "00:00",
+   "team": "WET",
+   "type": "goalie",
+   "player": "1. Lax, Hjalmar",
+   "detail": "GK In"
+  },
+  {
+   "period": "1:a perioden",
+   "time": "00:00",
+   "team": "VIR",
+   "type": "goalie",
+   "player": "7. Sandlund, Oliver",
+   "detail": "GK In"
+  }
+ ],
+ "updatedAt": "2026-11-29T15:07:47.200Z"
+}
