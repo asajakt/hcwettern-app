@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-11-29T18:07:48.301Z",
- "sourceUpdatedAt": "2026-11-29 19:04",
+ "updatedAt": "2026-11-29T19:07:52.818Z",
+ "sourceUpdatedAt": "2026-11-29 19:25",
  "standings": [
   {
    "rank": 1,
@@ -1179,7 +1179,8 @@
    "homeScore": 9,
    "awayScore": 2,
    "periods": "4-0, 2-1, 3-1",
-   "overtime": false
+   "overtime": false,
+   "spectators": 51
   },
   {
    "scheduleId": "93304065",
