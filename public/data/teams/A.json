@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-11-30T12:07:46.977Z",
- "sourceUpdatedAt": "2026-11-29 19:25",
+ "updatedAt": "2026-11-30T13:07:46.250Z",
+ "sourceUpdatedAt": "2026-11-30 13:12",
  "standings": [
   {
    "rank": 1,
@@ -1410,7 +1410,7 @@
   {
    "scheduleId": "93304090",
    "round": 18,
-   "date": "2027-01-06T16:00",
+   "date": "2027-01-08T19:00",
    "home": "Eksjö HC",
    "away": "Linköping Mighty Ravens HC",
    "venue": "Storegårdshallen",
