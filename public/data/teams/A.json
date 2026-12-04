@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-04T20:07:48.575Z",
- "sourceUpdatedAt": "2026-11-30 13:12",
+ "updatedAt": "2026-12-04T21:07:46.832Z",
+ "sourceUpdatedAt": "2026-12-04 21:37",
  "standings": [
   {
    "rank": 1,
@@ -74,6 +74,28 @@
   },
   {
    "rank": 4,
+   "team": "Rydaholms SK",
+   "abbr": "RYD",
+   "gp": 13,
+   "w": 6,
+   "t": 1,
+   "l": 6,
+   "otw": 0,
+   "otl": 1,
+   "gf": 53,
+   "ga": 44,
+   "gd": 9,
+   "pts": 19,
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "rank": 5,
    "team": "Motala AIF HK",
    "abbr": "MOT",
    "gp": 12,
@@ -90,28 +112,6 @@
     "W",
     "L",
     "O",
-    "L",
-    "W"
-   ]
-  },
-  {
-   "rank": 5,
-   "team": "Rydaholms SK",
-   "abbr": "RYD",
-   "gp": 12,
-   "w": 5,
-   "t": 1,
-   "l": 6,
-   "otw": 0,
-   "otl": 1,
-   "gf": 49,
-   "ga": 43,
-   "gd": 6,
-   "pts": 16,
-   "form": [
-    "O",
-    "W",
-    "W",
     "L",
     "W"
    ]
@@ -208,15 +208,15 @@
    "rank": 10,
    "team": "Linköping Mighty Ravens HC",
    "abbr": "LIN",
-   "gp": 11,
+   "gp": 12,
    "w": 1,
    "t": 0,
-   "l": 10,
+   "l": 11,
    "otw": 0,
    "otl": 0,
-   "gf": 19,
-   "ga": 62,
-   "gd": -43,
+   "gf": 20,
+   "ga": 66,
+   "gd": -46,
    "pts": 3,
    "form": [
     "L",
@@ -1184,12 +1184,18 @@
   },
   {
    "scheduleId": "93304065",
+   "gameId": "1118680",
    "round": 13,
    "date": "2026-12-04T19:00",
    "home": "Rydaholms SK",
    "away": "Linköping Mighty Ravens HC",
    "venue": "Talavidshallen",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 4,
+   "awayScore": 1,
+   "periods": "1-0, 1-1, 2-0",
+   "overtime": false,
+   "spectators": 67
   },
   {
    "scheduleId": "93304067",
@@ -2662,6 +2668,18 @@
   },
   {
    "rank": 9,
+   "number": "2",
+   "name": "Albin Bengtsson",
+   "abbr": "RYD",
+   "team": "Rydaholms SK",
+   "pos": "CE",
+   "gp": 11,
+   "g": 9,
+   "a": 11,
+   "tp": 20
+  },
+  {
+   "rank": 10,
    "number": "15",
    "name": "Agaton Lantz",
    "abbr": "VAL",
@@ -2671,18 +2689,6 @@
    "g": 5,
    "a": 15,
    "tp": 20
-  },
-  {
-   "rank": 10,
-   "number": "2",
-   "name": "Albin Bengtsson",
-   "abbr": "RYD",
-   "team": "Rydaholms SK",
-   "pos": "CE",
-   "gp": 10,
-   "g": 8,
-   "a": 11,
-   "tp": 19
   },
   {
    "rank": 11,
