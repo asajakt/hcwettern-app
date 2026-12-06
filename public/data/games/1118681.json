@@ -7,19 +7,19 @@
  "date": "2026-12-06T16:00",
  "venue": "Sparbankshallen",
  "status": "live",
- "statusText": "1:a perioden",
- "homeScore": 0,
- "awayScore": 0,
- "periods": "0-0",
+ "statusText": "2:a perioden",
+ "homeScore": 3,
+ "awayScore": 2,
+ "periods": "1-0, 2-2",
  "shots": [
-  0,
-  0
+  13,
+  8
  ],
  "pim": [
-  0,
-  0
+  4,
+  2
  ],
- "spectators": 326,
+ "spectators": 1206,
  "events": [
   {
    "period": "1:a perioden",
@@ -36,7 +36,92 @@
    "type": "goalie",
    "player": "30. Johansson, Melvin",
    "detail": "GK In"
+  },
+  {
+   "period": "1:a perioden",
+   "time": "12:01",
+   "team": "VAL",
+   "type": "goal",
+   "score": "1-0",
+   "strength": "EQ",
+   "player": "2. Ekelund, Isak",
+   "assists": []
+  },
+  {
+   "period": "1:a perioden",
+   "time": "13:19",
+   "team": "VAL",
+   "type": "penalty",
+   "player": "18. Ringborg, Gustav",
+   "detail": "2 min · Tripping (13:19 - 15:19)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "20:40",
+   "team": "VAL",
+   "type": "goal",
+   "score": "2-0",
+   "strength": "EQ",
+   "player": "88. Agebrink, Simon",
+   "assists": [
+    "81. Rotviker, Emil",
+    "10. Lekander, Philip"
+   ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "20:51",
+   "team": "VAL",
+   "type": "goal",
+   "score": "3-0",
+   "strength": "EQ",
+   "player": "11. Lindeborg, Petrus",
+   "assists": [
+    "2. Ekelund, Isak",
+    "13. Gillberg, Casper"
+   ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "21:28",
+   "team": "WET",
+   "type": "goal",
+   "score": "3-1",
+   "strength": "EQ",
+   "player": "10. Andersson, Vilgot",
+   "assists": [
+    "80. Adman, Felix",
+    "19. Kadebro, Wiggo"
+   ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "21:36",
+   "team": "WET",
+   "type": "penalty",
+   "player": "88. Karlsson Berglund, Hampus",
+   "detail": "2 min · Interference (21:36 - 23:36)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "21:36",
+   "team": "VAL",
+   "type": "penalty",
+   "player": "11. Lindeborg, Petrus",
+   "detail": "2 min · High Sticking (21:36 - 23:36)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "26:16",
+   "team": "WET",
+   "type": "goal",
+   "score": "3-2",
+   "strength": "EQ",
+   "player": "40. Johansson, Robin",
+   "assists": [
+    "9. Appelqvist, Axel"
+   ]
   }
  ],
- "updatedAt": "2026-12-06T15:07:44.618Z"
+ "updatedAt": "2026-12-06T16:07:56.359Z"
 }
