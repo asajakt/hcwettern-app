@@ -1,4 +1,45 @@
 {
- "game": null,
- "updatedAt": "2026-12-06T14:07:44.253Z"
+ "game": {
+  "gameId": "1118681",
+  "home": "Valdemarsviks IF",
+  "away": "HC Wettern",
+  "homeAbbr": "VAL",
+  "awayAbbr": "WET",
+  "date": "2026-12-06T16:00",
+  "venue": "Sparbankshallen",
+  "status": "live",
+  "statusText": "1:a perioden",
+  "homeScore": 0,
+  "awayScore": 0,
+  "periods": "0-0",
+  "shots": [
+   0,
+   0
+  ],
+  "pim": [
+   0,
+   0
+  ],
+  "spectators": 326,
+  "events": [
+   {
+    "period": "1:a perioden",
+    "time": "00:00",
+    "team": "VAL",
+    "type": "goalie",
+    "player": "3. Lundgren, Ludwig",
+    "detail": "GK In"
+   },
+   {
+    "period": "1:a perioden",
+    "time": "00:00",
+    "team": "WET",
+    "type": "goalie",
+    "player": "30. Johansson, Melvin",
+    "detail": "GK In"
+   }
+  ],
+  "updatedAt": "2026-12-06T15:07:44.618Z"
+ },
+ "updatedAt": "2026-12-06T15:07:44.619Z"
 }
