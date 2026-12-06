@@ -8,19 +8,19 @@
   "date": "2026-12-06T16:00",
   "venue": "Sparbankshallen",
   "status": "live",
-  "statusText": "2:a perioden",
-  "homeScore": 3,
+  "statusText": "3:e perioden",
+  "homeScore": 4,
   "awayScore": 2,
-  "periods": "1-0, 2-2",
+  "periods": "1-0, 2-2, 1-0",
   "shots": [
-   13,
-   8
+   34,
+   17
   ],
   "pim": [
-   4,
-   2
+   8,
+   4
   ],
-  "spectators": 1206,
+  "spectators": 1700,
   "events": [
    {
     "period": "1:a perioden",
@@ -79,7 +79,7 @@
     "player": "11. Lindeborg, Petrus",
     "assists": [
      "2. Ekelund, Isak",
-     "13. Gillberg, Casper"
+     "15. Lantz, Agaton"
     ]
    },
    {
@@ -122,9 +122,43 @@
     "assists": [
      "9. Appelqvist, Axel"
     ]
+   },
+   {
+    "period": "2:a perioden",
+    "time": "34:32",
+    "team": "WET",
+    "type": "penalty",
+    "player": "51. Wallinder, Linus",
+    "detail": "2 min · Interference (34:32 - 36:32)"
+   },
+   {
+    "period": "3:e perioden",
+    "time": "41:41",
+    "team": "VAL",
+    "type": "penalty",
+    "player": "19. Mörlin, Melvin",
+    "detail": "2 min · Tripping (41:41 - 43:41)"
+   },
+   {
+    "period": "3:e perioden",
+    "time": "45:51",
+    "team": "VAL",
+    "type": "goal",
+    "score": "4-2",
+    "strength": "EQ",
+    "player": "88. Agebrink, Simon",
+    "assists": []
+   },
+   {
+    "period": "3:e perioden",
+    "time": "53:32",
+    "team": "VAL",
+    "type": "penalty",
+    "player": "66. Åberg, David",
+    "detail": "2 min · Tripping (53:32 - 55:32)"
    }
   ],
-  "updatedAt": "2026-12-06T16:07:56.359Z"
+  "updatedAt": "2026-12-06T17:07:45.452Z"
  },
- "updatedAt": "2026-12-06T16:07:56.360Z"
+ "updatedAt": "2026-12-06T17:07:45.453Z"
 }

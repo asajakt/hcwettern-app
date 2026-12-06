@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-06T16:07:54.061Z",
- "sourceUpdatedAt": "2026-12-05 19:45",
+ "updatedAt": "2026-12-06T17:07:43.177Z",
+ "sourceUpdatedAt": "2026-12-06 18:06",
  "standings": [
   {
    "rank": 1,
@@ -118,28 +118,50 @@
   },
   {
    "rank": 6,
-   "team": "Skillingaryds IS",
-   "abbr": "SKI",
-   "gp": 13,
-   "w": 5,
+   "team": "Eksjö HC",
+   "abbr": "EKS",
+   "gp": 14,
+   "w": 6,
    "t": 0,
    "l": 8,
    "otw": 0,
    "otl": 0,
-   "gf": 47,
-   "ga": 46,
-   "gd": 1,
-   "pts": 15,
+   "gf": 46,
+   "ga": 78,
+   "gd": -32,
+   "pts": 18,
    "form": [
     "W",
+    "W",
+    "L",
+    "L",
+    "W"
+   ]
+  },
+  {
+   "rank": 7,
+   "team": "Skillingaryds IS",
+   "abbr": "SKI",
+   "gp": 14,
+   "w": 5,
+   "t": 0,
+   "l": 9,
+   "otw": 0,
+   "otl": 0,
+   "gf": 50,
+   "ga": 50,
+   "gd": 0,
+   "pts": 15,
+   "form": [
     "L",
     "W",
+    "L",
     "L",
     "L"
    ]
   },
   {
-   "rank": 7,
+   "rank": 8,
    "team": "Lenhovda IF",
    "abbr": "LEN",
    "gp": 13,
@@ -158,28 +180,6 @@
     "L",
     "W",
     "O"
-   ]
-  },
-  {
-   "rank": 8,
-   "team": "Eksjö HC",
-   "abbr": "EKS",
-   "gp": 13,
-   "w": 5,
-   "t": 0,
-   "l": 8,
-   "otw": 0,
-   "otl": 0,
-   "gf": 42,
-   "ga": 75,
-   "gd": -33,
-   "pts": 15,
-   "form": [
-    "W",
-    "W",
-    "W",
-    "L",
-    "L"
    ]
   },
   {
@@ -1226,12 +1226,18 @@
   },
   {
    "scheduleId": "93304069",
+   "gameId": "1118684",
    "round": 14,
    "date": "2026-12-06T16:00",
    "home": "Skillingaryds IS",
    "away": "Eksjö HC",
    "venue": "Movalla Ishall",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 3,
+   "awayScore": 4,
+   "periods": "1-2, 1-1, 1-1",
+   "overtime": false,
+   "spectators": 140
   },
   {
    "scheduleId": "93304070",
