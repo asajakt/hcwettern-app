@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-10T10:07:48.503Z",
- "sourceUpdatedAt": "2026-12-07 14:04",
+ "updatedAt": "2026-12-10T11:07:50.755Z",
+ "sourceUpdatedAt": "2026-12-10 12:06",
  "standings": [
   {
    "rank": 1,
@@ -1282,15 +1282,6 @@
    "status": "scheduled"
   },
   {
-   "scheduleId": "93304072",
-   "round": 15,
-   "date": "2026-12-10T19:00",
-   "home": "HC Wettern",
-   "away": "Skillingaryds IS",
-   "venue": "Vadstena Ishall",
-   "status": "scheduled"
-  },
-  {
    "scheduleId": "93304073",
    "round": 15,
    "date": "2026-12-11T19:00",
@@ -1315,6 +1306,15 @@
    "home": "IK Guts Finspång",
    "away": "Linköping Mighty Ravens HC",
    "venue": "Arena Grosvad",
+   "status": "scheduled"
+  },
+  {
+   "scheduleId": "93304072",
+   "round": 15,
+   "date": "2026-12-18T19:00",
+   "home": "HC Wettern",
+   "away": "Skillingaryds IS",
+   "venue": "Vadstena Ishall",
    "status": "scheduled"
   },
   {
