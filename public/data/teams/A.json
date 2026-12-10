@@ -3,7 +3,7 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-10T07:07:43.869Z",
+ "updatedAt": "2026-12-10T08:07:50.695Z",
  "sourceUpdatedAt": "2026-12-07 14:04",
  "standings": [
   {
@@ -2037,6 +2037,15 @@
    "height": 1,
    "weight": 1,
    "youthClub": "Mjölby HC"
+  },
+  {
+   "number": "47",
+   "name": "Alwin Rosén",
+   "pos": "RD",
+   "shoots": "L",
+   "height": 176,
+   "weight": 72,
+   "youthClub": "HC Wettern"
   },
   {
    "number": "51",
