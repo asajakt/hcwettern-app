@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-10T20:07:46.653Z",
- "sourceUpdatedAt": "2026-12-10 12:06",
+ "updatedAt": "2026-12-10T21:07:54.987Z",
+ "sourceUpdatedAt": "2026-12-10 21:27",
  "standings": [
   {
    "rank": 1,
@@ -76,22 +76,22 @@
    "rank": 4,
    "team": "Rydaholms SK",
    "abbr": "RYD",
-   "gp": 14,
+   "gp": 15,
    "w": 7,
    "t": 1,
-   "l": 6,
+   "l": 7,
    "otw": 0,
    "otl": 1,
-   "gf": 57,
-   "ga": 45,
-   "gd": 12,
+   "gf": 61,
+   "ga": 52,
+   "gd": 9,
    "pts": 22,
    "form": [
-    "W",
     "L",
     "W",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -120,21 +120,21 @@
    "rank": 6,
    "team": "Lenhovda IF",
    "abbr": "LEN",
-   "gp": 14,
-   "w": 5,
+   "gp": 15,
+   "w": 6,
    "t": 2,
    "l": 7,
    "otw": 1,
    "otl": 1,
-   "gf": 57,
-   "ga": 53,
-   "gd": 4,
-   "pts": 18,
+   "gf": 64,
+   "ga": 57,
+   "gd": 7,
+   "pts": 21,
    "form": [
-    "W",
     "L",
     "W",
     "O",
+    "W",
     "W"
    ]
   },
@@ -1274,12 +1274,18 @@
   },
   {
    "scheduleId": "93304071",
+   "gameId": "1118686",
    "round": 15,
    "date": "2026-12-10T19:00",
    "home": "Lenhovda IF",
    "away": "Rydaholms SK",
    "venue": "ELITFÖNSTER ARENA",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 7,
+   "awayScore": 4,
+   "periods": "2-2, 1-1, 4-1",
+   "overtime": false,
+   "spectators": 53
   },
   {
    "scheduleId": "93304073",
@@ -2695,6 +2701,18 @@
   },
   {
    "rank": 8,
+   "number": "20",
+   "name": "Linus Vingren",
+   "abbr": "RYD",
+   "team": "Rydaholms SK",
+   "pos": "LW",
+   "gp": 11,
+   "g": 8,
+   "a": 14,
+   "tp": 22
+  },
+  {
+   "rank": 9,
    "number": "88",
    "name": "Hampus Karlsson Berglund",
    "abbr": "WET",
@@ -2706,7 +2724,7 @@
    "tp": 21
   },
   {
-   "rank": 9,
+   "rank": 10,
    "number": "15",
    "name": "Agaton Lantz",
    "abbr": "VAL",
@@ -2718,7 +2736,7 @@
    "tp": 21
   },
   {
-   "rank": 10,
+   "rank": 11,
    "number": "40",
    "name": "Oscar Eckerberg",
    "abbr": "MOT",
@@ -2730,31 +2748,31 @@
    "tp": 20
   },
   {
-   "rank": 11,
+   "rank": 12,
    "number": "2",
    "name": "Albin Bengtsson",
    "abbr": "RYD",
    "team": "Rydaholms SK",
    "pos": "CE",
-   "gp": 12,
+   "gp": 13,
    "g": 9,
    "a": 11,
    "tp": 20
   },
   {
-   "rank": 12,
-   "number": "20",
-   "name": "Linus Vingren",
-   "abbr": "RYD",
-   "team": "Rydaholms SK",
-   "pos": "LW",
-   "gp": 10,
-   "g": 7,
-   "a": 13,
-   "tp": 20
+   "rank": 13,
+   "number": "15",
+   "name": "Malte Dobrini",
+   "abbr": "LEN",
+   "team": "Lenhovda IF",
+   "pos": "RW",
+   "gp": 15,
+   "g": 9,
+   "a": 10,
+   "tp": 19
   },
   {
-   "rank": 13,
+   "rank": 14,
    "number": "7",
    "name": "Jimmy Bothén",
    "abbr": "MOT",
@@ -2766,7 +2784,7 @@
    "tp": 19
   },
   {
-   "rank": 14,
+   "rank": 15,
    "number": "80",
    "name": "Felix Adman",
    "abbr": "WET",
@@ -2776,18 +2794,6 @@
    "g": 4,
    "a": 15,
    "tp": 19
-  },
-  {
-   "rank": 15,
-   "number": "21",
-   "name": "Oliver Lindqvist",
-   "abbr": "WET",
-   "team": "HC Wettern",
-   "pos": "LW",
-   "gp": 11,
-   "g": 10,
-   "a": 8,
-   "tp": 18
   }
  ],
  "abbreviations": {
@@ -2795,11 +2801,11 @@
   "Valdemarsviks IF": "VAL",
   "Motala AIF HK": "MOT",
   "Rydaholms SK": "RYD",
-  "IK Guts Finspång": "IKGF",
   "Lenhovda IF": "LEN",
+  "IK Guts Finspång": "IKGF",
   "Eksjö HC": "EKS",
-  "Virserums SGF": "VIR",
   "Skillingaryds IS": "SKI",
+  "Virserums SGF": "VIR",
   "Linköping Mighty Ravens HC": "LIN"
  }
 }
