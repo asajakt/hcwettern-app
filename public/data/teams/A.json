@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-13T16:07:54.555Z",
- "sourceUpdatedAt": "2026-12-11 21:41",
+ "updatedAt": "2026-12-13T17:07:45.787Z",
+ "sourceUpdatedAt": "2026-12-13 18:05",
  "standings": [
   {
    "rank": 1,
@@ -32,37 +32,37 @@
    "rank": 2,
    "team": "HC Wettern",
    "abbr": "WET",
-   "gp": 14,
-   "w": 11,
+   "gp": 15,
+   "w": 12,
    "t": 2,
    "l": 1,
    "otw": 2,
    "otl": 0,
-   "gf": 98,
-   "ga": 44,
-   "gd": 54,
-   "pts": 37,
+   "gf": 100,
+   "ga": 45,
+   "gd": 55,
+   "pts": 40,
    "form": [
     "W",
     "W",
     "W",
-    "W",
-    "L"
+    "L",
+    "W"
    ]
   },
   {
    "rank": 3,
    "team": "IK Guts Finspång",
    "abbr": "IKGF",
-   "gp": 15,
+   "gp": 16,
    "w": 9,
    "t": 0,
-   "l": 6,
+   "l": 7,
    "otw": 0,
    "otl": 0,
-   "gf": 63,
-   "ga": 51,
-   "gd": 12,
+   "gf": 64,
+   "ga": 54,
+   "gd": 10,
    "pts": 27,
    "form": [
     "W",
@@ -74,6 +74,28 @@
   },
   {
    "rank": 4,
+   "team": "Motala AIF HK",
+   "abbr": "MOT",
+   "gp": 15,
+   "w": 8,
+   "t": 1,
+   "l": 6,
+   "otw": 0,
+   "otl": 1,
+   "gf": 63,
+   "ga": 56,
+   "gd": 7,
+   "pts": 25,
+   "form": [
+    "O",
+    "L",
+    "W",
+    "W",
+    "L"
+   ]
+  },
+  {
+   "rank": 5,
    "team": "Rydaholms SK",
    "abbr": "RYD",
    "gp": 15,
@@ -95,47 +117,25 @@
    ]
   },
   {
-   "rank": 5,
-   "team": "Motala AIF HK",
-   "abbr": "MOT",
-   "gp": 14,
-   "w": 7,
-   "t": 1,
-   "l": 6,
-   "otw": 0,
-   "otl": 1,
-   "gf": 60,
-   "ga": 55,
-   "gd": 5,
-   "pts": 22,
-   "form": [
-    "O",
-    "L",
-    "W",
-    "W",
-    "L"
-   ]
-  },
-  {
    "rank": 6,
    "team": "Lenhovda IF",
    "abbr": "LEN",
-   "gp": 15,
+   "gp": 16,
    "w": 6,
    "t": 2,
-   "l": 7,
+   "l": 8,
    "otw": 1,
    "otl": 1,
-   "gf": 64,
-   "ga": 57,
-   "gd": 7,
+   "gf": 65,
+   "ga": 59,
+   "gd": 6,
    "pts": 21,
    "form": [
-    "L",
     "W",
     "O",
     "W",
-    "W"
+    "W",
+    "L"
    ]
   },
   {
@@ -1352,12 +1352,18 @@
   },
   {
    "scheduleId": "93304076",
+   "gameId": "1118691",
    "round": 16,
    "date": "2026-12-13T16:00",
    "home": "HC Wettern",
    "away": "Lenhovda IF",
    "venue": "Vadstena Ishall",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 2,
+   "awayScore": 1,
+   "periods": "0-0, 0-1, 2-0",
+   "overtime": false,
+   "spectators": 55
   },
   {
    "scheduleId": "93304077",

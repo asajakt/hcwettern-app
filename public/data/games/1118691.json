@@ -7,19 +7,19 @@
  "date": "2026-12-13T16:00",
  "venue": "Vadstena Ishall",
  "status": "live",
- "statusText": "2:a perioden",
- "homeScore": 0,
+ "statusText": "Game Finished",
+ "homeScore": 2,
  "awayScore": 1,
- "periods": "0-0, 0-1",
+ "periods": "0-0, 0-1, 2-0",
  "shots": [
-  11,
-  5
+  33,
+  27
  ],
  "pim": [
-  4,
-  2
+  6,
+  10
  ],
- "spectators": 1459,
+ "spectators": 55,
  "events": [
   {
    "period": "1:a perioden",
@@ -73,7 +73,110 @@
     "26. Wiberg, Elias",
     "52. Einarsson, Erik"
    ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "40:00",
+   "team": "LEN",
+   "type": "penalty",
+   "player": "87. Degler, Edvin",
+   "detail": "2 min · Unsportsmanlike Conduct (40:00 - 42:00)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "46:54",
+   "team": "LEN",
+   "type": "penalty",
+   "player": "91. Kristensen, Jonathan",
+   "detail": "2 min · Roughing (46:54 - 48:54)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "46:54",
+   "team": "WET",
+   "type": "penalty",
+   "player": "3. Rosén, Alwin",
+   "detail": "2 min · Roughing (46:54 - 48:54)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "46:54",
+   "team": "LEN",
+   "type": "penalty",
+   "player": "7. Mihalovic, Mathias",
+   "detail": "2 min · Boarding (46:54 - 48:54)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "51:11",
+   "team": "WET",
+   "type": "goal",
+   "score": "1-1",
+   "strength": "EQ",
+   "player": "77. Andersson, Olle",
+   "assists": [
+    "10. Andersson, Vilgot",
+    "19. Kadebro, Wiggo"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "56:11",
+   "team": "WET",
+   "type": "goal",
+   "score": "2-1",
+   "strength": "EQ",
+   "player": "77. Andersson, Olle",
+   "assists": [
+    "80. Adman, Felix"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "59:35",
+   "team": "LEN",
+   "type": "goalie",
+   "player": "35. Sjöström, Max",
+   "detail": "GK Out"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "59:43",
+   "team": "LEN",
+   "type": "timeout"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "59:49",
+   "team": "LEN",
+   "type": "penalty",
+   "player": "19. Lindqvist, Elias",
+   "detail": "2 min · Tripping (59:49 - 60:00)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "59:49",
+   "team": "LEN",
+   "type": "goalie",
+   "player": "35. Sjöström, Max",
+   "detail": "GK In"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "60:00",
+   "team": "WET",
+   "type": "goalie",
+   "player": "30. Johansson, Melvin",
+   "detail": "GK Out"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "60:00",
+   "team": "LEN",
+   "type": "goalie",
+   "player": "35. Sjöström, Max",
+   "detail": "GK Out"
   }
  ],
- "updatedAt": "2026-12-13T16:07:56.657Z"
+ "updatedAt": "2026-12-13T17:07:46.862Z"
 }
