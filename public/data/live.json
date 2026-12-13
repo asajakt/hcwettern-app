@@ -1,4 +1,45 @@
 {
- "game": null,
- "updatedAt": "2026-12-13T14:07:49.778Z"
+ "game": {
+  "gameId": "1118691",
+  "home": "HC Wettern",
+  "away": "Lenhovda IF",
+  "homeAbbr": "WET",
+  "awayAbbr": "LEN",
+  "date": "2026-12-13T16:00",
+  "venue": "Vadstena Ishall",
+  "status": "live",
+  "statusText": "1:a perioden",
+  "homeScore": 0,
+  "awayScore": 0,
+  "periods": "0-0",
+  "shots": [
+   0,
+   0
+  ],
+  "pim": [
+   0,
+   0
+  ],
+  "spectators": 519,
+  "events": [
+   {
+    "period": "1:a perioden",
+    "time": "00:00",
+    "team": "WET",
+    "type": "goalie",
+    "player": "30. Johansson, Melvin",
+    "detail": "GK In"
+   },
+   {
+    "period": "1:a perioden",
+    "time": "00:00",
+    "team": "LEN",
+    "type": "goalie",
+    "player": "35. Sjöström, Max",
+    "detail": "GK In"
+   }
+  ],
+  "updatedAt": "2026-12-13T15:07:47.066Z"
+ },
+ "updatedAt": "2026-12-13T15:07:47.066Z"
 }
