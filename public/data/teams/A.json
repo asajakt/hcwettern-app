@@ -3,23 +3,23 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-13T17:18:06.153Z",
- "sourceUpdatedAt": "2026-12-13 18:15",
+ "updatedAt": "2026-12-13T18:07:43.012Z",
+ "sourceUpdatedAt": "2026-12-13 18:37",
  "standings": [
   {
    "rank": 1,
    "team": "Valdemarsviks IF",
    "abbr": "VAL",
-   "gp": 15,
-   "w": 13,
+   "gp": 16,
+   "w": 14,
    "t": 1,
    "l": 1,
    "otw": 1,
    "otl": 0,
-   "gf": 78,
-   "ga": 39,
-   "gd": 39,
-   "pts": 41,
+   "gf": 84,
+   "ga": 40,
+   "gd": 44,
+   "pts": 44,
    "form": [
     "W",
     "W",
@@ -208,15 +208,15 @@
    "rank": 10,
    "team": "Linköping Mighty Ravens HC",
    "abbr": "LIN",
-   "gp": 14,
+   "gp": 15,
    "w": 1,
    "t": 0,
-   "l": 13,
+   "l": 14,
    "otw": 0,
    "otl": 0,
-   "gf": 24,
-   "ga": 81,
-   "gd": -57,
+   "gf": 25,
+   "ga": 87,
+   "gd": -62,
    "pts": 3,
    "form": [
     "L",
@@ -1396,12 +1396,18 @@
   },
   {
    "scheduleId": "93304080",
+   "gameId": "1118695",
    "round": 16,
    "date": "2026-12-13T16:00",
    "home": "Valdemarsviks IF",
    "away": "Linköping Mighty Ravens HC",
    "venue": "Sparbankshallen",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 6,
+   "awayScore": 1,
+   "periods": "1-1, 1-0, 4-0",
+   "overtime": false,
+   "spectators": 62
   },
   {
    "scheduleId": "93304081",
@@ -2657,13 +2663,25 @@
    "abbr": "VAL",
    "team": "Valdemarsviks IF",
    "pos": "CE",
-   "gp": 15,
-   "g": 10,
+   "gp": 16,
+   "g": 11,
    "a": 21,
-   "tp": 31
+   "tp": 32
   },
   {
    "rank": 2,
+   "number": "11",
+   "name": "Petrus Lindeborg",
+   "abbr": "VAL",
+   "team": "Valdemarsviks IF",
+   "pos": "LW",
+   "gp": 15,
+   "g": 18,
+   "a": 11,
+   "tp": 29
+  },
+  {
+   "rank": 3,
    "number": "16",
    "name": "Moltas Forsén",
    "abbr": "WET",
@@ -2675,7 +2693,7 @@
    "tp": 28
   },
   {
-   "rank": 3,
+   "rank": 4,
    "number": "34",
    "name": "Jesper Nilsson",
    "abbr": "MOT",
@@ -2685,18 +2703,6 @@
    "g": 10,
    "a": 18,
    "tp": 28
-  },
-  {
-   "rank": 4,
-   "number": "11",
-   "name": "Petrus Lindeborg",
-   "abbr": "VAL",
-   "team": "Valdemarsviks IF",
-   "pos": "LW",
-   "gp": 14,
-   "g": 16,
-   "a": 11,
-   "tp": 27
   },
   {
    "rank": 5,
@@ -2724,6 +2730,18 @@
   },
   {
    "rank": 7,
+   "number": "15",
+   "name": "Agaton Lantz",
+   "abbr": "VAL",
+   "team": "Valdemarsviks IF",
+   "pos": "CE",
+   "gp": 15,
+   "g": 6,
+   "a": 19,
+   "tp": 25
+  },
+  {
+   "rank": 8,
    "number": "86",
    "name": "Alexander Skoglund",
    "abbr": "IKGF",
@@ -2735,19 +2753,19 @@
    "tp": 24
   },
   {
-   "rank": 8,
-   "number": "15",
-   "name": "Agaton Lantz",
-   "abbr": "VAL",
-   "team": "Valdemarsviks IF",
-   "pos": "CE",
-   "gp": 14,
-   "g": 6,
-   "a": 18,
+   "rank": 9,
+   "number": "20",
+   "name": "Linus Vingren",
+   "abbr": "RYD",
+   "team": "Rydaholms SK",
+   "pos": "LW",
+   "gp": 12,
+   "g": 9,
+   "a": 15,
    "tp": 24
   },
   {
-   "rank": 9,
+   "rank": 10,
    "number": "40",
    "name": "Oscar Eckerberg",
    "abbr": "MOT",
@@ -2759,7 +2777,7 @@
    "tp": 23
   },
   {
-   "rank": 10,
+   "rank": 11,
    "number": "9",
    "name": "Axel Appelqvist",
    "abbr": "WET",
@@ -2771,19 +2789,19 @@
    "tp": 22
   },
   {
-   "rank": 11,
-   "number": "20",
-   "name": "Linus Vingren",
+   "rank": 12,
+   "number": "2",
+   "name": "Albin Bengtsson",
    "abbr": "RYD",
    "team": "Rydaholms SK",
-   "pos": "LW",
-   "gp": 11,
-   "g": 8,
-   "a": 14,
-   "tp": 22
+   "pos": "CE",
+   "gp": 14,
+   "g": 10,
+   "a": 11,
+   "tp": 21
   },
   {
-   "rank": 12,
+   "rank": 13,
    "number": "88",
    "name": "Hampus Karlsson Berglund",
    "abbr": "WET",
@@ -2793,18 +2811,6 @@
    "g": 7,
    "a": 14,
    "tp": 21
-  },
-  {
-   "rank": 13,
-   "number": "2",
-   "name": "Albin Bengtsson",
-   "abbr": "RYD",
-   "team": "Rydaholms SK",
-   "pos": "CE",
-   "gp": 13,
-   "g": 9,
-   "a": 11,
-   "tp": 20
   },
   {
    "rank": 14,
