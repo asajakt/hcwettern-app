@@ -8,19 +8,19 @@
   "date": "2026-12-13T16:00",
   "venue": "Vadstena Ishall",
   "status": "live",
-  "statusText": "1:a perioden",
+  "statusText": "2:a perioden",
   "homeScore": 0,
-  "awayScore": 0,
-  "periods": "0-0",
+  "awayScore": 1,
+  "periods": "0-0, 0-1",
   "shots": [
-   0,
-   0
+   11,
+   5
   ],
   "pim": [
-   0,
-   0
+   4,
+   2
   ],
-  "spectators": 519,
+  "spectators": 1459,
   "events": [
    {
     "period": "1:a perioden",
@@ -37,9 +37,46 @@
     "type": "goalie",
     "player": "35. Sjöström, Max",
     "detail": "GK In"
+   },
+   {
+    "period": "1:a perioden",
+    "time": "19:41",
+    "team": "WET",
+    "type": "penalty",
+    "player": "3. Rosén, Alwin",
+    "detail": "2 min · Crosschecking (19:41 - 21:41)"
+   },
+   {
+    "period": "2:a perioden",
+    "time": "23:41",
+    "team": "WET",
+    "type": "penalty",
+    "player": "51. Wallinder, Linus",
+    "detail": "2 min · Hooking (23:41 - 25:41)"
+   },
+   {
+    "period": "2:a perioden",
+    "time": "27:11",
+    "team": "LEN",
+    "type": "penalty",
+    "player": "26. Wiberg, Elias",
+    "detail": "2 min · Slashing (27:11 - 29:11)"
+   },
+   {
+    "period": "2:a perioden",
+    "time": "30:33",
+    "team": "LEN",
+    "type": "goal",
+    "score": "0-1",
+    "strength": "EQ",
+    "player": "87. Degler, Edvin",
+    "assists": [
+     "26. Wiberg, Elias",
+     "52. Einarsson, Erik"
+    ]
    }
   ],
-  "updatedAt": "2026-12-13T15:07:47.066Z"
+  "updatedAt": "2026-12-13T16:07:56.657Z"
  },
- "updatedAt": "2026-12-13T15:07:47.066Z"
+ "updatedAt": "2026-12-13T16:07:56.658Z"
 }
