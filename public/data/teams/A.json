@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-14T13:07:44.266Z",
- "sourceUpdatedAt": "2026-12-14 13:22",
+ "updatedAt": "2026-12-14T14:07:47.113Z",
+ "sourceUpdatedAt": "2026-12-14 14:15",
  "standings": [
   {
    "rank": 1,
@@ -1335,7 +1335,7 @@
   {
    "scheduleId": "93304072",
    "round": 15,
-   "date": "2026-12-18T19:00",
+   "date": "2027-01-28T19:00",
    "home": "HC Wettern",
    "away": "Skillingaryds IS",
    "venue": "Vadstena Ishall",
