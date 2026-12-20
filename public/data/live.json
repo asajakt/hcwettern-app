@@ -8,19 +8,19 @@
   "date": "2026-12-20T16:00",
   "venue": "Talavidshallen",
   "status": "live",
-  "statusText": "1:a perioden",
-  "homeScore": 0,
-  "awayScore": 0,
-  "periods": "0-0",
+  "statusText": "2:a perioden",
+  "homeScore": 2,
+  "awayScore": 4,
+  "periods": "1-2, 1-2",
   "shots": [
-   0,
-   0
+   10,
+   10
   ],
   "pim": [
-   2,
-   0
+   6,
+   2
   ],
-  "spectators": 540500,
+  "spectators": 632,
   "events": [
    {
     "period": "1:a perioden",
@@ -44,10 +44,112 @@
     "team": "RYD",
     "type": "penalty",
     "player": "13. Jonasson, Melwin",
-    "detail": "2 min · Hooking (05:00 - )"
+    "detail": "2 min · Hooking (05:00 - 06:51)"
+   },
+   {
+    "period": "1:a perioden",
+    "time": "06:51",
+    "team": "WET",
+    "type": "goal",
+    "score": "0-1",
+    "strength": "PP1",
+    "player": "88. Karlsson Berglund, Hampus",
+    "assists": [
+     "80. Adman, Felix",
+     "16. Forsén, Moltas"
+    ]
+   },
+   {
+    "period": "1:a perioden",
+    "time": "08:13",
+    "team": "WET",
+    "type": "goal",
+    "score": "0-2",
+    "strength": "EQ",
+    "player": "19. Kadebro, Wiggo",
+    "assists": [
+     "10. Andersson, Vilgot",
+     "80. Adman, Felix"
+    ]
+   },
+   {
+    "period": "1:a perioden",
+    "time": "16:50",
+    "team": "WET",
+    "type": "penalty",
+    "player": "58. Rooth, Emil",
+    "detail": "2 min · Tripping (16:50 - 17:29)"
+   },
+   {
+    "period": "1:a perioden",
+    "time": "17:29",
+    "team": "RYD",
+    "type": "goal",
+    "score": "1-2",
+    "strength": "PP1",
+    "player": "17. Lis, Jakub",
+    "assists": [
+     "7. Strid, Eric",
+     "16. Eriksson, Jesper"
+    ]
+   },
+   {
+    "period": "2:a perioden",
+    "time": "20:21",
+    "team": "RYD",
+    "type": "goal",
+    "score": "2-2",
+    "strength": "EQ",
+    "player": "20. Vingren, Linus",
+    "assists": [
+     "21. Pettersson, Jakob",
+     "2. Bengtsson, Albin"
+    ]
+   },
+   {
+    "period": "2:a perioden",
+    "time": "22:13",
+    "team": "RYD",
+    "type": "penalty",
+    "player": "12. Harrysson, Hampus",
+    "detail": "2 min · Crosschecking (22:13 - 23:17)"
+   },
+   {
+    "period": "2:a perioden",
+    "time": "23:17",
+    "team": "WET",
+    "type": "goal",
+    "score": "2-3",
+    "strength": "PP1",
+    "player": "19. Kadebro, Wiggo",
+    "assists": [
+     "58. Rooth, Emil",
+     "10. Andersson, Vilgot"
+    ]
+   },
+   {
+    "period": "2:a perioden",
+    "time": "25:07",
+    "team": "RYD",
+    "type": "penalty",
+    "player": "31. Söderberg, Emanuel",
+    "detail": "2 min · Crosschecking (25:07 - 25:57)"
+   },
+   {
+    "period": "2:a perioden",
+    "time": "25:57",
+    "team": "WET",
+    "type": "goal",
+    "score": "2-4",
+    "strength": "PP1",
+    "player": "10. Andersson, Vilgot",
+    "assists": [
+     "58. Rooth, Emil",
+     "3. Rosén, Alwin"
+    ]
    }
   ],
-  "updatedAt": "2026-12-20T15:07:53.924Z"
+  "updatedAt": "2026-12-20T16:07:48.553Z"
  },
- "updatedAt": "2026-12-20T15:07:53.925Z"
+ "updatedAt": "2026-12-20T16:07:48.554Z"
 }
