@@ -7,19 +7,19 @@
  "date": "2026-12-20T16:00",
  "venue": "Talavidshallen",
  "status": "live",
- "statusText": "2:a perioden",
- "homeScore": 2,
- "awayScore": 4,
- "periods": "1-2, 1-2",
+ "statusText": "3:e perioden",
+ "homeScore": 3,
+ "awayScore": 8,
+ "periods": "1-2, 1-4, 1-2",
  "shots": [
-  10,
-  10
+  21,
+  25
  ],
  "pim": [
-  6,
-  2
+  12,
+  6
  ],
- "spectators": 632,
+ "spectators": 541356,
  "events": [
   {
    "period": "1:a perioden",
@@ -146,7 +146,109 @@
     "58. Rooth, Emil",
     "3. Rosén, Alwin"
    ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "29:29",
+   "team": "WET",
+   "type": "goal",
+   "score": "2-5",
+   "strength": "EQ",
+   "player": "96. Johansson, Filip",
+   "assists": [
+    "86. Carlsvärd, Olle",
+    "10. Andersson, Vilgot"
+   ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "30:20",
+   "team": "WET",
+   "type": "penalty",
+   "player": "10. Andersson, Vilgot",
+   "detail": "2 min · High Sticking (30:20 - 32:20)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "30:20",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "21. Pettersson, Jakob",
+   "detail": "2 min · High Sticking (30:20 - 32:20)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "33:17",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "7. Strid, Eric",
+   "detail": "2 min · Interference (33:17 - 34:18)"
+  },
+  {
+   "period": "2:a perioden",
+   "time": "34:18",
+   "team": "WET",
+   "type": "goal",
+   "score": "2-6",
+   "strength": "PP1",
+   "player": "16. Forsén, Moltas",
+   "assists": [
+    "80. Adman, Felix",
+    "96. Johansson, Filip"
+   ]
+  },
+  {
+   "period": "2:a perioden",
+   "time": "39:07",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "5. Johansson, Linus",
+   "detail": "2 min · Hooking (39:07 - 41:07)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "48:44",
+   "team": "RYD",
+   "type": "goal",
+   "score": "3-6",
+   "strength": "EQ",
+   "player": "21. Pettersson, Jakob",
+   "assists": [
+    "14. Gustafsson-Jern, Wille"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "50:26",
+   "team": "WET",
+   "type": "goal",
+   "score": "3-7",
+   "strength": "EQ",
+   "player": "86. Carlsvärd, Olle",
+   "assists": [
+    "76. Fagrell, Lukas"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "52:59",
+   "team": "WET",
+   "type": "goal",
+   "score": "3-8",
+   "strength": "EQ",
+   "player": "16. Forsén, Moltas",
+   "assists": [
+    "9. Appelqvist, Axel"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "53:56",
+   "team": "WET",
+   "type": "penalty",
+   "player": "76. Fagrell, Lukas",
+   "detail": "2 min · Tripping (53:56 - )"
   }
  ],
- "updatedAt": "2026-12-20T16:07:48.553Z"
+ "updatedAt": "2026-12-20T17:07:52.182Z"
 }

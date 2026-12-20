@@ -3,8 +3,8 @@
  "name": "A-lag",
  "league": "HockeyTrean Herr Syd D",
  "seriesId": 21407,
- "updatedAt": "2026-12-20T16:07:46.264Z",
- "sourceUpdatedAt": "2026-12-14 14:15",
+ "updatedAt": "2026-12-20T17:07:49.816Z",
+ "sourceUpdatedAt": "2026-12-20 18:03",
  "standings": [
   {
    "rank": 1,
@@ -186,37 +186,37 @@
    "rank": 9,
    "team": "Virserums SGF",
    "abbr": "VIR",
-   "gp": 15,
-   "w": 3,
+   "gp": 16,
+   "w": 4,
    "t": 1,
    "l": 11,
    "otw": 0,
    "otl": 1,
-   "gf": 41,
-   "ga": 79,
-   "gd": -38,
-   "pts": 10,
+   "gf": 48,
+   "ga": 83,
+   "gd": -35,
+   "pts": 13,
    "form": [
-    "L",
     "L",
     "O",
     "L",
-    "L"
+    "L",
+    "W"
    ]
   },
   {
    "rank": 10,
    "team": "Linköping Mighty Ravens HC",
    "abbr": "LIN",
-   "gp": 15,
+   "gp": 16,
    "w": 1,
    "t": 0,
-   "l": 14,
+   "l": 15,
    "otw": 0,
    "otl": 0,
-   "gf": 25,
-   "ga": 87,
-   "gd": -62,
+   "gf": 29,
+   "ga": 94,
+   "gd": -65,
    "pts": 3,
    "form": [
     "L",
@@ -1430,12 +1430,18 @@
   },
   {
    "scheduleId": "93304083",
+   "gameId": "1118698",
    "round": 17,
    "date": "2026-12-20T16:00",
    "home": "Linköping Mighty Ravens HC",
    "away": "Virserums SGF",
    "venue": "Stångebro Ishall",
-   "status": "scheduled"
+   "status": "final",
+   "homeScore": 4,
+   "awayScore": 7,
+   "periods": "2-1, 2-2, 0-4",
+   "overtime": false,
+   "spectators": 25
   },
   {
    "scheduleId": "93304084",
@@ -2565,8 +2571,8 @@
    "gwg": 0
   },
   {
-   "number": "3",
-   "name": "Melvin Sjöö-Laisio",
+   "number": "76",
+   "name": "Melvin** Sjöö-Laisio",
    "pos": "LW",
    "gp": 6,
    "g": 0,
