@@ -6,20 +6,20 @@
  "awayAbbr": "WET",
  "date": "2026-12-20T16:00",
  "venue": "Talavidshallen",
- "status": "live",
- "statusText": "3:e perioden",
- "homeScore": 3,
+ "status": "final",
+ "statusText": "Slutresultat",
+ "homeScore": 5,
  "awayScore": 8,
- "periods": "1-2, 1-4, 1-2",
+ "periods": "1-2, 1-4, 3-2",
  "shots": [
-  21,
-  25
+  34,
+  38
  ],
  "pim": [
-  12,
-  6
+  38,
+  8
  ],
- "spectators": 541356,
+ "spectators": 77,
  "events": [
   {
    "period": "1:a perioden",
@@ -247,8 +247,90 @@
    "team": "WET",
    "type": "penalty",
    "player": "76. Fagrell, Lukas",
-   "detail": "2 min · Tripping (53:56 - )"
+   "detail": "2 min · Tripping (53:56 - 55:47)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "55:47",
+   "team": "RYD",
+   "type": "goal",
+   "score": "4-8",
+   "strength": "PP1",
+   "player": "25. Lindahl, Johannes",
+   "assists": [
+    "17. Lis, Jakub",
+    "9. Claesson, Samuel"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "56:17",
+   "team": "RYD",
+   "type": "goal",
+   "score": "5-8",
+   "strength": "EQ",
+   "player": "21. Pettersson, Jakob",
+   "assists": [
+    "23. Andersson, Joel",
+    "20. Vingren, Linus"
+   ]
+  },
+  {
+   "period": "3:e perioden",
+   "time": "56:52",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "25. Lindahl, Johannes",
+   "detail": "2 min · Tripping (56:52 - 58:52)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "57:43",
+   "team": "WET",
+   "type": "penalty",
+   "player": "16. Forsén, Moltas",
+   "detail": "2 min · Holding (57:43 - 59:43)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "58:42",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "2. Bengtsson, Albin",
+   "detail": "2 min · Crosschecking (58:42 - 60:00)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "58:42",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "2. Bengtsson, Albin",
+   "detail": "2 min · Unsportsmanlike Conduct (60:00 - 60:00)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "58:42",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "2. Bengtsson, Albin",
+   "detail": "20 min · Game Misconduct (58:42 - 60:00)"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "60:00",
+   "team": "RYD",
+   "type": "goalie",
+   "player": "31. Söderberg, Emanuel",
+   "detail": "GK Out"
+  },
+  {
+   "period": "3:e perioden",
+   "time": "60:00",
+   "team": "WET",
+   "type": "goalie",
+   "player": "30. Johansson, Melvin",
+   "detail": "GK Out"
   }
  ],
- "updatedAt": "2026-12-20T17:07:52.182Z"
+ "updatedAt": "2026-12-20T17:38:17.616Z"
 }
