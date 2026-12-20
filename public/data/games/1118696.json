@@ -1,0 +1,50 @@
+{
+ "gameId": "1118696",
+ "home": "Rydaholms SK",
+ "away": "HC Wettern",
+ "homeAbbr": "RYD",
+ "awayAbbr": "WET",
+ "date": "2026-12-20T16:00",
+ "venue": "Talavidshallen",
+ "status": "live",
+ "statusText": "1:a perioden",
+ "homeScore": 0,
+ "awayScore": 0,
+ "periods": "0-0",
+ "shots": [
+  0,
+  0
+ ],
+ "pim": [
+  2,
+  0
+ ],
+ "spectators": 540500,
+ "events": [
+  {
+   "period": "1:a perioden",
+   "time": "00:00",
+   "team": "RYD",
+   "type": "goalie",
+   "player": "31. Söderberg, Emanuel",
+   "detail": "GK In"
+  },
+  {
+   "period": "1:a perioden",
+   "time": "00:00",
+   "team": "WET",
+   "type": "goalie",
+   "player": "30. Johansson, Melvin",
+   "detail": "GK In"
+  },
+  {
+   "period": "1:a perioden",
+   "time": "05:00",
+   "team": "RYD",
+   "type": "penalty",
+   "player": "13. Jonasson, Melwin",
+   "detail": "2 min · Hooking (05:00 - )"
+  }
+ ],
+ "updatedAt": "2026-12-20T15:07:53.924Z"
+}
